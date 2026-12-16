@@ -1,0 +1,21 @@
+{
+  "titulo": "A bolinha da Lia (falsa crença clássica)",
+  "fatos_iniciais": [
+    {"objeto": "bolinha", "local": "cesta"},
+    {"objeto": "carrinho", "local": "prateleira"}
+  ],
+  "personagens": [
+    {"nome": "Lia", "quer": "bolinha"},
+    {"nome": "Rui", "quer": "carrinho"},
+    {"nome": "Bia", "quer": "bolinha"}
+  ],
+  "presentes_no_inicio": ["Lia", "Rui", "Bia"],
+  "eventos": [
+    {"tipo": "mover", "objeto": "bolinha", "de": "cesta", "para": "caixa",
+     "presentes": ["Rui", "Bia"],
+     "descricao": "Lia sai do palco; Rui tira a bolinha da cesta e guarda na caixa (Bia vê tudo)"},
+    {"tipo": "contar", "objeto": "carrinho", "de": "Rui", "para": "Lia",
+     "local_informado": "caixa",
+     "descricao": "Rui conta a Lia que o carrinho está na caixa (mentirinha: está na prateleira)"}
+  ]
+}
