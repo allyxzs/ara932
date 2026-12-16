@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="382" viewBox="0 0 860 382">
+<rect width="100%" height="100%" fill="#2a1a12"/>
+<path d="M0 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M36 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M72 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M108 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M144 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M180 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M216 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M252 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M288 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M324 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M360 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M396 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M432 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M468 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M504 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M540 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M576 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M612 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M648 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M684 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M720 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M756 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M792 0 q18 26 36 0 z" fill="#8e2323"/>
+<path d="M828 0 q18 26 36 0 z" fill="#8e2323"/>
+<text x="28" y="52" font-family="Georgia,serif" font-size="22" fill="#f6e7c8">ARA 932 · Mapa de crenças — A bolinha da Lia (falsa crença clássica)</text>
+<text x="28" y="74" font-family="monospace" font-size="12" fill="#d8b98a">célula = o que o fantoche acredita × onde o objeto realmente está · simulação com personagens fictícios</text>
+<text x="305" y="86" font-family="Georgia,serif" font-size="15" fill="#f6e7c8" text-anchor="middle">bolinha</text>
+<text x="655" y="86" font-family="Georgia,serif" font-size="15" fill="#f6e7c8" text-anchor="middle">carrinho</text>
+<circle cx="52" cy="122" r="17" fill="#e8c39a" stroke="#5a3a22" stroke-width="2"/>
+<circle cx="46" cy="118" r="2.6" fill="#2a1a12"/><circle cx="58" cy="118" r="2.6" fill="#2a1a12"/>
+<path d="M45 128 q7 6 14 0" stroke="#2a1a12" fill="none" stroke-width="2"/>
+<text x="80" y="128" font-family="Georgia,serif" font-size="17" fill="#f6e7c8">Lia</text>
+<rect x="134" y="96" width="342" height="56" rx="12" fill="#b03a30" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="305" y="120" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: cesta</text>
+<text x="305" y="140" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: caixa · ✗ falsa crença</text>
+<rect x="484" y="96" width="342" height="56" rx="12" fill="#b03a30" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="655" y="120" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: caixa</text>
+<text x="655" y="140" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: prateleira · ✗ falsa crença</text>
+<circle cx="52" cy="196" r="17" fill="#e8c39a" stroke="#5a3a22" stroke-width="2"/>
+<circle cx="46" cy="192" r="2.6" fill="#2a1a12"/><circle cx="58" cy="192" r="2.6" fill="#2a1a12"/>
+<path d="M45 202 q7 6 14 0" stroke="#2a1a12" fill="none" stroke-width="2"/>
+<text x="80" y="202" font-family="Georgia,serif" font-size="17" fill="#f6e7c8">Rui</text>
+<rect x="134" y="170" width="342" height="56" rx="12" fill="#3f7d4e" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="305" y="194" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: caixa</text>
+<text x="305" y="214" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: caixa · ✓</text>
+<rect x="484" y="170" width="342" height="56" rx="12" fill="#3f7d4e" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="655" y="194" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: prateleira</text>
+<text x="655" y="214" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: prateleira · ✓</text>
+<circle cx="52" cy="270" r="17" fill="#e8c39a" stroke="#5a3a22" stroke-width="2"/>
+<circle cx="46" cy="266" r="2.6" fill="#2a1a12"/><circle cx="58" cy="266" r="2.6" fill="#2a1a12"/>
+<path d="M45 276 q7 6 14 0" stroke="#2a1a12" fill="none" stroke-width="2"/>
+<text x="80" y="276" font-family="Georgia,serif" font-size="17" fill="#f6e7c8">Bia</text>
+<rect x="134" y="244" width="342" height="56" rx="12" fill="#3f7d4e" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="305" y="268" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: caixa</text>
+<text x="305" y="288" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: caixa · ✓</text>
+<rect x="484" y="244" width="342" height="56" rx="12" fill="#3f7d4e" stroke="#f6e7c8" stroke-width="1.5"/>
+<text x="655" y="268" font-family="monospace" font-size="13" fill="#fff8e7" text-anchor="middle">acredita: prateleira</text>
+<text x="655" y="288" font-family="monospace" font-size="12" fill="#ffe9c4" text-anchor="middle">real: prateleira · ✓</text>
+<text x="28" y="360" font-family="monospace" font-size="12" fill="#d8b98a">resumo: 4 verdadeira(s) · 2 falsa(s) · 0 desconhecida(s) — a previsão de ação segue a crença, não o fato</text>
+</svg>
